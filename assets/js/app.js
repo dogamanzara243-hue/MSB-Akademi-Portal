@@ -7,15 +7,20 @@
   if (!grid) return;
 
   const createCard = (module) => {
-    const isActive = module.status === "active" && typeof module.url === "string" && module.url.startsWith("https://");
-    const card = document.createElement(isActive ? "a" : "article");
+    const isActive =
+      module.status === "active" &&
+      typeof module.url === "string" &&
+      /^https:\/\//i.test(module.url);
 
+    // Use a normal same-tab anchor for reliable mobile browser navigation.
+    const card = document.createElement(isActive ? "a" : "article");
     card.className = "module-card" + (isActive ? "" : " disabled");
+
     if (isActive) {
-      card.href = module.url;
-      card.target = "_blank";
-      card.rel = "noopener noreferrer";
-      card.setAttribute("aria-label", module.name + " modülünü yeni sekmede aç");
+      card.setAttribute("href", module.url);
+      card.setAttribute("aria-label", (module.name || "Modül") + " modülünü aç");
+    } else {
+      card.setAttribute("aria-disabled", "true");
     }
 
     const icon = document.createElement("span");
@@ -38,12 +43,15 @@
 
     const action = document.createElement("span");
     action.className = "open-label";
-    action.textContent = isActive ? "Modülü aç ↗" : "Yakında";
+    action.textContent = isActive
+      ? (module.action || "Modülü aç") + " →"
+      : "Yakında";
 
     meta.append(status, action);
     card.append(icon, title, description, meta);
     return card;
   };
 
+  grid.replaceChildren();
   modules.forEach((module) => grid.appendChild(createCard(module)));
 })();
