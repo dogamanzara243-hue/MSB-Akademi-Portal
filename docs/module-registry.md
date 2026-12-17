@@ -1,6 +1,6 @@
 # Modül Kayıt Rehberi
 
-Yeni bir modül eklemek için `assets/js/modules.js` dosyasına kayıt ekleyin.
+Yeni bir modül eklemek veya mevcut modül bağlantısını değiştirmek için `assets/js/modules.js` dosyasını güncelleyin.
 
 Alanlar:
 
@@ -13,3 +13,15 @@ Alanlar:
 - `action`: İnsan tarafından okunabilir eylem etiketi.
 
 Bir kart yalnızca `status` değeri `active` ve URL değeri HTTPS olduğunda bağlantıya dönüşür.
+
+## Ana portala bağlı modüller
+
+- Eğitim Modülü — yayımlanmış eğitim uygulaması.
+- Bilgi Merkezi — bağımsız bilgi ve kaynak kataloğu.
+- Duyurular Merkezi — bağımsız duyuru modülü.
+- Sınav ve Değerlendirme Merkezi — statik demo; gerçek kimlik doğrulama veya sunucu tarafı yetkilendirme içermez.
+- Yapay Zekâ Modülü — arayüz prototipi; gerçek model/API bağlantısı henüz etkin değildir.
+
+Simülasyon Merkezi ve Analiz ve Raporlama modülleri henüz planlama aşamasındadır.
+
+Not: Bağımsız modüller ayrı depolarda kalır. Ana portal yalnızca bu modüllere bağlantı verir; modül kodlarını veya verilerini birleştirmez.
