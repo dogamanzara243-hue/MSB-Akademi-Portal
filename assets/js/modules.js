@@ -15,7 +15,7 @@ window.MSB_MODULES = [
     name: "Bilgi Merkezi",
     description: "Eğitim kaynakları, rehberler ve doküman kataloğu.",
     icon: "▥",
-    status: "active",
+    status: "prototype",
     url: "https://dogamanzara243-hue.github.io/MSB-Akademi-Bilgi-Merkezi/",
     action: "Modülü aç"
   },
@@ -24,7 +24,7 @@ window.MSB_MODULES = [
     name: "Duyurular Merkezi",
     description: "Akademi duyuruları, bilgilendirmeler ve tarihli bildirimler.",
     icon: "▣",
-    status: "active",
+    status: "prototype",
     url: "https://dogamanzara243-hue.github.io/MSB-Akademi-Duyurular/",
     action: "Modülü aç"
   },
@@ -33,7 +33,7 @@ window.MSB_MODULES = [
     name: "Sınav ve Değerlendirme Merkezi",
     description: "Soru havuzu, sınav oluşturma, süreli değerlendirme ve sonuç raporları. Demo sürümüdür.",
     icon: "✓",
-    status: "active",
+    status: "prototype",
     url: "https://dogamanzara243-hue.github.io/MSB-Akademi-Sinav-Merkezi/",
     action: "Demo modülünü aç"
   },
@@ -42,7 +42,7 @@ window.MSB_MODULES = [
     name: "Yapay Zekâ Modülü",
     description: "Eğitim içeriklerini açıklama, özetleme ve kavramları öğrenme için arayüz prototipi. Gerçek yapay zekâ bağlantısı henüz etkin değildir.",
     icon: "✳",
-    status: "active",
+    status: "prototype",
     url: "https://dogamanzara243-hue.github.io/MSB-Akademi-Yapay-Zeka/",
     action: "Demo modülünü aç"
   },
