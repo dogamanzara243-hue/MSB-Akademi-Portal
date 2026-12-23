@@ -7,8 +7,9 @@
   if (!grid) return;
 
   const createCard = (module) => {
+    const isPrototype = module.status === "prototype";
     const isActive =
-      module.status === "active" &&
+      (module.status === "active" || isPrototype) &&
       typeof module.url === "string" &&
       /^https:\/\//i.test(module.url);
 
@@ -38,8 +39,8 @@
     meta.className = "module-meta";
 
     const status = document.createElement("span");
-    status.className = "status" + (isActive ? " active" : "");
-    status.textContent = isActive ? "Yayında" : "Planlanıyor";
+    status.className = "status" + (isActive && !isPrototype ? " active" : "") + (isPrototype ? " prototype" : "");
+    status.textContent = isPrototype ? "Prototip" : isActive ? "Yayında" : "Planlanıyor";
 
     const action = document.createElement("span");
     action.className = "open-label";
