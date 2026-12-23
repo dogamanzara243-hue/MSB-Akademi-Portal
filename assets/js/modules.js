@@ -4,11 +4,11 @@ window.MSB_MODULES = [
   {
     id: "education",
     name: "Eğitim Modülü",
-    description: "Dersler, çevrim içi eğitimler, sınavlar ve katılımcı gelişim takibi.",
+    description: "Eğitim modülünün bağımsız deposu belirlendiğinde bu alandan erişime açılacaktır.",
     icon: "▤",
-    status: "active",
-    url: "https://dogamanzara243-hue.github.io/Mst-Academi/",
-    action: "Modülü aç"
+    status: "planned",
+    url: null,
+    action: "Bağlantı bekleniyor"
   },
   {
     id: "knowledge",
